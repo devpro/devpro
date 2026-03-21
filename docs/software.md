@@ -5,12 +5,12 @@
 ### CLI
 
 * [almops](https://github.com/devpro/almops)
-* [cygnus](https://github.com/kalosyni/cygnus)
+* [cygnus](https://github.com/devpro/cygnus)
 * [mdbatlas](https://github.com/devpro/mongodb-atlas-dotnet-client)
 
 ### Web
 
-* [keeptrack](https://github.com/devpro/keep-track)
+* [Keeptrack](https://github.com/devpro/keeptrack)
 
 ## Libraries
 
@@ -18,8 +18,7 @@
 
 * .NET
   * [2hire](https://github.com/devpro/2hire-dotnet-client)
-  * [Emby](https://github.com/devpro/emby-dotnet-client)
-  * [ServiceNow](https://github.com/rabbids-incubator/servicenow-dotnet-client)
+  * [ServiceNow](https://github.com/devpro/servicenow-dotnet-client)
   * [Yanport](https://github.com/devpro/yanport-dotnet-client)
 
 ### Collections
