@@ -1,9 +1,7 @@
 # Samples
 
-* [Ansible](https://github.com/devpro/ansible-samples)
-* [Blazor](https://github.com/devpro/blazor-samples)
-* [Go](https://github.com/devpro/go-samples)
+* [CI Pipeline](https://github.com/devpro/ci-pipeline-samples)
+* [Epinio](https://github.com/devpro/epinio-samples)
 * [Packer](https://github.com/devpro/packer-samples)
 * [Sonar](https://github.com/devpro/sonar-samples)
-* [SpecFlow](https://github.com/devpro/specflow-samples)
-* [Terraform](https://github.com/devpro/terraform-samples)
+* [MonoGame](https://github.com/devpro/monogame-samples)
